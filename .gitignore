@@ -1,0 +1,6 @@
+data/
+.cache/
+ref/
+__pycache__/
+*.pkl
+.DS_Store

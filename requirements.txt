@@ -1,0 +1,8 @@
+numpy
+pandas
+pyarrow
+huggingface_hub
+bm25s
+PyStemmer
+sentence-transformers
+matplotlib

@@ -1,0 +1,103 @@
+{
+  "selection_log": [
+    {
+      "step": 0,
+      "weights": {
+        "anticipate-0.6b-passages-cpc-bm25": 1.0
+      },
+      "dev_A_recall@10": 0.5564
+    },
+    {
+      "step": 1,
+      "added": "qwen3-embedding-0.6b-finetuned-soup",
+      "weight": 0.5,
+      "dev_A_recall@10": 0.5602
+    },
+    {
+      "step": 2,
+      "added": "patembed-large",
+      "weight": 0.5,
+      "dev_A_recall@10": 0.5658
+    },
+    {
+      "step": 3,
+      "added": "anticipate-0.6b",
+      "weight": 0.5,
+      "dev_A_recall@10": 0.5692
+    }
+  ],
+  "k_sweep_dev_A": {
+    "10": 0.572130202488514,
+    "30": 0.5724688545287366,
+    "60": 0.5692206956195831,
+    "100": 0.5637338746550133
+  },
+  "dev_B_start": {
+    "all": {
+      "recall@10": 0.5517,
+      "recall@100": 0.8187,
+      "recall@1000": 0.9409,
+      "ndcg@10": 0.4408,
+      "mrr@10": 0.4995,
+      "queries": 2269
+    },
+    "ptab": {
+      "recall@10": 0.5937,
+      "recall@100": 0.8406,
+      "recall@1000": 0.9523,
+      "ndcg@10": 0.4542,
+      "mrr@10": 0.4765,
+      "queries": 1077
+    },
+    "us_oa": {
+      "recall@10": 0.5138,
+      "recall@100": 0.799,
+      "recall@1000": 0.9306,
+      "ndcg@10": 0.4287,
+      "mrr@10": 0.5202,
+      "queries": 1192
+    }
+  },
+  "dev_B_fused": {
+    "all": {
+      "recall@10": 0.5611,
+      "recall@100": 0.8247,
+      "recall@1000": 0.946,
+      "ndcg@10": 0.4448,
+      "mrr@10": 0.5019,
+      "queries": 2269
+    },
+    "ptab": {
+      "recall@10": 0.6057,
+      "recall@100": 0.8491,
+      "recall@1000": 0.9555,
+      "ndcg@10": 0.4585,
+      "mrr@10": 0.4817,
+      "queries": 1077
+    },
+    "us_oa": {
+      "recall@10": 0.5208,
+      "recall@100": 0.8027,
+      "recall@1000": 0.9374,
+      "ndcg@10": 0.4324,
+      "mrr@10": 0.5201,
+      "queries": 1192
+    }
+  },
+  "dev_B_paired_recall@10": {
+    "n": 2269,
+    "diff": 0.0094,
+    "ci95": [
+      0.0005,
+      0.018
+    ]
+  },
+  "dev_B_paired_ndcg@10": {
+    "n": 2269,
+    "diff": 0.004,
+    "ci95": [
+      -0.0025,
+      0.0102
+    ]
+  }
+}

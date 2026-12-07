@@ -1,0 +1,12 @@
+{
+  "weights": {
+    "anticipate-0.6b-passages-cpc-bm25": 1.0,
+    "qwen3-embedding-0.6b-finetuned-soup": 0.5,
+    "patembed-large": 0.5,
+    "anticipate-0.6b": 0.5
+  },
+  "k": 30,
+  "depth": 200,
+  "start_system": "anticipate-0.6b-passages-cpc-bm25",
+  "backfill": "anticipate-0.6b-passages-cpc-bm25"
+}
