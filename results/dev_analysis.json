@@ -1,0 +1,83 @@
+{
+  "split": "dev",
+  "queries": 4561,
+  "recall@10": {
+    "anticipate-0.6b": 0.5289,
+    "anticipate-0.6b-passages": 0.5377,
+    "anticipate-0.6b-passages-cpc": 0.5433,
+    "anticipate-0.6b-passages-cpc-bm25": 0.5541,
+    "bm25": 0.332,
+    "embeddinggemma-2": 0.3815,
+    "harrier-0.6b": 0.4382,
+    "harrier-0.6b-finetuned-soup": 0.5111,
+    "octen-embedding-0.6b": 0.4129,
+    "paecter": 0.3937,
+    "patembed-large": 0.4345,
+    "patentsberta": 0.2448,
+    "qwen3-embedding-0.6b": 0.4008,
+    "qwen3-embedding-0.6b-finetuned-soup": 0.4956,
+    "fusion": 0.5668
+  },
+  "union_top10_ceiling": 0.7283,
+  "examiner_workload": {
+    "BM25": {
+      "median": 10.0,
+      "found_within_1": 0.2263,
+      "found_within_3": 0.3501,
+      "found_within_5": 0.4199,
+      "found_within_10": 0.5102,
+      "found_within_20": 0.5891,
+      "found_within_50": 0.6906
+    },
+    "Best released system": {
+      "median": 2.0,
+      "found_within_1": 0.3754,
+      "found_within_3": 0.5799,
+      "found_within_5": 0.658,
+      "found_within_10": 0.7459,
+      "found_within_20": 0.8132,
+      "found_within_50": 0.8882
+    },
+    "Fusion (this repo)": {
+      "median": 2.0,
+      "found_within_1": 0.3813,
+      "found_within_3": 0.5795,
+      "found_within_5": 0.6624,
+      "found_within_10": 0.7608,
+      "found_within_20": 0.8255,
+      "found_within_50": 0.8967
+    }
+  },
+  "recall@10_by_grade": {
+    "BM25": {
+      "X": {
+        "recall@10": 0.3409,
+        "queries": 4086
+      },
+      "Y": {
+        "recall@10": 0.283,
+        "queries": 1208
+      }
+    },
+    "Best released system": {
+      "X": {
+        "recall@10": 0.5677,
+        "queries": 4086
+      },
+      "Y": {
+        "recall@10": 0.4673,
+        "queries": 1208
+      }
+    },
+    "Fusion (this repo)": {
+      "X": {
+        "recall@10": 0.5811,
+        "queries": 4086
+      },
+      "Y": {
+        "recall@10": 0.48,
+        "queries": 1208
+      }
+    }
+  }
+}

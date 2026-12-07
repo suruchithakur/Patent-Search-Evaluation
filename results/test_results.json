@@ -1,0 +1,194 @@
+{
+  "config": {
+    "weights": {
+      "anticipate-0.6b-passages-cpc-bm25": 1.0,
+      "qwen3-embedding-0.6b-finetuned-soup": 0.5,
+      "patembed-large": 0.5,
+      "anticipate-0.6b": 0.5
+    },
+    "k": 30,
+    "depth": 200,
+    "start_system": "anticipate-0.6b-passages-cpc-bm25",
+    "backfill": "anticipate-0.6b-passages-cpc-bm25"
+  },
+  "A_start_system": {
+    "all": {
+      "recall@10": 0.5622,
+      "recall@100": 0.8205,
+      "recall@1000": 0.9385,
+      "ndcg@10": 0.4364,
+      "mrr@10": 0.4849,
+      "hit@10": 0.7492,
+      "docs_to_first_hit": 47.821,
+      "queries": 4837
+    },
+    "ptab": {
+      "recall@10": 0.6018,
+      "recall@100": 0.8448,
+      "recall@1000": 0.9414,
+      "ndcg@10": 0.4472,
+      "mrr@10": 0.461,
+      "hit@10": 0.7404,
+      "docs_to_first_hit": 52.7655,
+      "queries": 2469
+    },
+    "us_oa": {
+      "recall@10": 0.521,
+      "recall@100": 0.7952,
+      "recall@1000": 0.9356,
+      "ndcg@10": 0.4252,
+      "mrr@10": 0.5097,
+      "hit@10": 0.7584,
+      "docs_to_first_hit": 42.6655,
+      "queries": 2368
+    }
+  },
+  "B_fusion": {
+    "all": {
+      "recall@10": 0.5691,
+      "recall@100": 0.8279,
+      "recall@1000": 0.9418,
+      "ndcg@10": 0.4447,
+      "mrr@10": 0.4933,
+      "hit@10": 0.7527,
+      "docs_to_first_hit": 45.3457,
+      "queries": 4837
+    },
+    "ptab": {
+      "recall@10": 0.6058,
+      "recall@100": 0.8521,
+      "recall@1000": 0.9437,
+      "ndcg@10": 0.46,
+      "mrr@10": 0.4788,
+      "hit@10": 0.7432,
+      "docs_to_first_hit": 49.3973,
+      "queries": 2469
+    },
+    "us_oa": {
+      "recall@10": 0.5308,
+      "recall@100": 0.8027,
+      "recall@1000": 0.9399,
+      "ndcg@10": 0.4288,
+      "mrr@10": 0.5085,
+      "hit@10": 0.7627,
+      "docs_to_first_hit": 41.1212,
+      "queries": 2368
+    }
+  },
+  "paired_B_minus_A": {
+    "recall@10": {
+      "n": 4837,
+      "diff": 0.0068,
+      "ci95": [
+        0.0008,
+        0.013
+      ]
+    },
+    "ndcg@10": {
+      "n": 4837,
+      "diff": 0.0083,
+      "ci95": [
+        0.0038,
+        0.0129
+      ]
+    },
+    "recall@100": {
+      "n": 4837,
+      "diff": 0.0074,
+      "ci95": [
+        0.0035,
+        0.0111
+      ]
+    }
+  },
+  "paired_B_minus_A_by_source": {
+    "us_oa": {
+      "n": 2368,
+      "diff": 0.0099,
+      "ci95": [
+        0.0014,
+        0.0182
+      ]
+    },
+    "ptab": {
+      "n": 2469,
+      "diff": 0.0039,
+      "ci95": [
+        -0.0047,
+        0.0125
+      ]
+    }
+  },
+  "median_docs_to_first_hit": {
+    "A": 3.0,
+    "B": 3.0,
+    "bm25": 11.0,
+    "full-system": 2.0
+  },
+  "context": {
+    "bm25": {
+      "all": {
+        "recall@10": 0.3262,
+        "recall@100": 0.5844,
+        "recall@1000": 0.8197,
+        "ndcg@10": 0.2488,
+        "mrr@10": 0.2942,
+        "hit@10": 0.491,
+        "docs_to_first_hit": 153.3029,
+        "queries": 4837
+      },
+      "ptab": {
+        "recall@10": 0.3455,
+        "recall@100": 0.6116,
+        "recall@1000": 0.8484,
+        "ndcg@10": 0.2507,
+        "mrr@10": 0.2694,
+        "hit@10": 0.4727,
+        "docs_to_first_hit": 154.4739,
+        "queries": 2469
+      },
+      "us_oa": {
+        "recall@10": 0.3061,
+        "recall@100": 0.556,
+        "recall@1000": 0.7897,
+        "ndcg@10": 0.2468,
+        "mrr@10": 0.3201,
+        "hit@10": 0.5101,
+        "docs_to_first_hit": 152.0819,
+        "queries": 2368
+      }
+    },
+    "full-system": {
+      "all": {
+        "recall@10": 0.6182,
+        "recall@100": 0.8205,
+        "recall@1000": 0.9385,
+        "ndcg@10": 0.4953,
+        "mrr@10": 0.5485,
+        "hit@10": 0.7943,
+        "docs_to_first_hit": 46.3988,
+        "queries": 4837
+      },
+      "ptab": {
+        "recall@10": 0.6608,
+        "recall@100": 0.8448,
+        "recall@1000": 0.9414,
+        "ndcg@10": 0.5127,
+        "mrr@10": 0.5295,
+        "hit@10": 0.7906,
+        "docs_to_first_hit": 51.1896,
+        "queries": 2469
+      },
+      "us_oa": {
+        "recall@10": 0.5737,
+        "recall@100": 0.7952,
+        "recall@1000": 0.9356,
+        "ndcg@10": 0.4772,
+        "mrr@10": 0.5682,
+        "hit@10": 0.7981,
+        "docs_to_first_hit": 41.4037,
+        "queries": 2368
+      }
+    }
+  }
+}
